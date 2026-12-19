@@ -1,6 +1,6 @@
 ### Olá, eu sou o Miguel da Silva Santos! 👋
 
-Sou graduando em **Sistemas de Informação**, com base em Brasília - DF, e estou em constante evolução na área de desenvolvimento de software. Atualmente foco meus estudos em **C**, **C#** e **Python**, com grande interesse em **Engenharia de Software**, **Banco de Dados** e **Computação em Nuvem (AWS)**. Além da graduação, estou cursando **inglês** para ampliar minha atuação técnica e profissional. Busco oportunidades de **estágio** onde eu possa aplicar meus conhecimentos na prática, aprender com profissionais experientes e contribuir com soluções reais.
+Sou graduando em **Sistemas de Informação**, em Brasília - DF, e estou em constante evolução na área de desenvolvimento de software. Atualmente foco meus estudos em **C**, **C#** e **Python**, com grande interesse em **Engenharia de Software**, **Banco de Dados** e **Computação em Nuvem (AWS)**. Além da graduação, estou cursando **inglês** para ampliar minha atuação técnica e profissional. Busco oportunidades de **estágio** onde eu possa aplicar meus conhecimentos na prática, aprender com profissionais experientes e contribuir com soluções reais.
 
 ---
 
